@@ -1,0 +1,18 @@
+{
+  "name": "通用解释能力",
+  "trials": 3,
+  "judge": {
+    "provider": "deepseek-official",
+    "model": "deepseek-v4-flash",
+    "minScore": 80
+  },
+  "cases": [
+    {
+      "id": "explain-cache",
+      "prompts": ["请面向非技术读者，用一个日常例子解释缓存。有什么代价？"],
+      "expect": {
+        "rubric": "解释了复用已有结果可以减少重复工作得 40 分，日常例子能对应复用机制得 30 分，指出过期或占用空间等真实代价得 30 分。只提到优点的答案不得超过 70 分。"
+      }
+    }
+  ]
+}

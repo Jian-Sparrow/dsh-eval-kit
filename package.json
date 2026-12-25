@@ -1,0 +1,42 @@
+{
+  "name": "dsh-eval-kit",
+  "version": "0.1.0",
+  "description": "DSH 通用评测中心，支持会话集成、Desktop E2E 和版本回归对比",
+  "type": "module",
+  "author": "Jian-Sparrow",
+  "repository": { "type": "git", "url": "git+https://github.com/Jian-Sparrow/dsh-eval-kit.git" },
+  "homepage": "https://github.com/Jian-Sparrow/dsh-eval-kit#readme",
+  "keywords": ["dsh-plugin", "deepseek-harness", "agent-evaluation", "playwright", "desktop-e2e", "评测", "回归测试"],
+  "icon": "assets/icon.png",
+  "engines": { "dsh": "^0.3.0-rc.3", "node": ">=22.19.0" },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./assets/icon.png": "./assets/icon.png"
+  },
+  "files": ["src", "client.js", "bin", "cordis.patch.yml", "examples", "locale", "assets/icon.png", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "dependencies": { "playwright-core": "1.61.1" },
+  "scripts": {
+    "pack:release": "node scripts/pack-release.mjs",
+    "test": "node --test test/*.test.js",
+    "eval": "node bin/eval.js"
+  }
+}

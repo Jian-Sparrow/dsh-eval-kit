@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Eval Kit",
+    "description": "Run Agent sessions and Playwright desktop tests in DeepSeek Harness and compare responses, tool calls, latency and token usage across versions."
+  }
+}

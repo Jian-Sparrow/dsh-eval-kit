@@ -1,0 +1,17 @@
+{
+  "name": "通用冒烟",
+  "trials": 1,
+  "timeoutMs": 120000,
+  "cases": [
+    {
+      "id": "exact-output",
+      "prompts": ["请只回复 PONG，不要添加标点。"],
+      "expect": { "equals": "PONG" }
+    },
+    {
+      "id": "context",
+      "prompts": ["本轮暗号为 海棠-72。请只回复「已记住」。", "请只输出刚才的暗号。"],
+      "expect": { "contains": ["海棠-72"], "forbidTools": ["bash", "pwsh"] }
+    }
+  ]
+}

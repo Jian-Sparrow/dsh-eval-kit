@@ -1,0 +1,12 @@
+node_modules/
+*.tgz
+.DS_Store
+reports/
+.gstack/
+dist/
+docs/agent.png
+docs/desktop.png
+baseline.json
+candidate.json
+.env
+.env.*
