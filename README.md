@@ -6,12 +6,18 @@
 
 适用于 DSH 0.3 系列，从 `0.3.0-rc.3` 开始。已在 `0.3.0-rc.3` 上做集成测试。请在需要评测的 Web 或 Desktop 实例里任选一种方式安装。
 
-- **社区插件市场** · 目录收录并同步后，点击「更新插件市场」，搜索 `dsh-eval-kit`，核对作者 `Jian-Sparrow` 后安装。
+- **社区插件市场** · [收录申请](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26595) 合并并同步后，点击「更新插件市场」，搜索 `dsh-eval-kit`，核对作者 `Jian-Sparrow` 后安装。
 - **DSH 自定义插件索引** · 在「插件 → 实验性插件」开启「自定义插件索引」，到「发现 → 添加索引源」粘贴下面的地址，搜索 `dsh-eval-kit` 或「评测中心」。此方式从 GitHub 获取源码并安装依赖。
 - **本地安装** · 下载 [v0.1.0 安装包](https://github.com/Jian-Sparrow/dsh-eval-kit/releases/download/v0.1.0/dsh-eval-kit-0.1.0.tgz)，在插件管理器选择本地安装包。安装包已包含 Playwright Core。
 
 ```text
 https://raw.githubusercontent.com/Jian-Sparrow/dsh-eval-kit/main/index.json
+```
+
+如果无法访问 GitHub 原始文件，可以改用 [jsDelivr 上的同一索引](https://cdn.jsdelivr.net/gh/Jian-Sparrow/dsh-eval-kit@main/index.json)。已配置 GitHub SSH 的用户也可直接添加以下 Git 索引源。索引读取和插件下载是两个步骤，下载遇到网络超时可改用本地安装包。
+
+```text
+git+ssh://git@github.com/Jian-Sparrow/dsh-eval-kit.git
 ```
 
 ## 界面预览
